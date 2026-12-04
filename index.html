@@ -184,7 +184,8 @@
   if(!grupos.length){ el.innerHTML = '<p class="carregando">Nenhuma unidade disponível no momento. Fale com a IS Comercial.</p>'; return; }
   let cidade = null, html = '';
   grupos.forEach(g => {
-    if(g.cidade !== cidade){ html += `<div class="city-label">${esc(g.cidade)}</div>`; cidade = g.cidade; }
+    const secao = g.lancamento ? 'Lançamento · em construção' : g.cidade;
+    if(secao !== cidade){ html += `<div class="city-label">${esc(secao)}</div>`; cidade = secao; }
     html += empCard(g);
   });
   el.innerHTML = html;

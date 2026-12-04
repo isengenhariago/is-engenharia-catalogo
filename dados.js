@@ -1,4 +1,4 @@
-/* IS Engenharia — dados do catálogo (Rev01 · 04/12/2026)
+/* IS Engenharia — dados do catálogo (Rev02 · 04/12/2026)
  * Fonte: Planilha Mestre de Disponibilidade (aba Imóveis), a mesma do atendente virtual.
  * O app da web (integracao-planilha/Catalogo.gs) devolve só as colunas públicas.
  * Aqui ficam apenas os dados de EMPREENDIMENTO que a planilha não tem
@@ -19,7 +19,7 @@
   // Empreendimento novo sem entrada aqui aparece com card padrão (quartos/áreas da planilha).
   const EMPREENDIMENTOS = [
     { re: /at\s*home/i, chave: "athome",
-      bairro: "Bairro Anhanguera (Goiânia)", situacao: "EM CONSTRUÇÃO",
+      bairro: "Lançamento · Bairro Anhanguera (Goiânia)", situacao: "EM CONSTRUÇÃO",
       whatsapp: WHATSAPP_CELIO, contatoNome: "Célio",
       entradaPct: 0.20, // tabela da incorporação: 20% entrada + 80% financiamento Caixa
       quartosAuto: false, comissao: false, cols: 4,
@@ -177,8 +177,10 @@
       g.lat = g.cfg.lat != null ? g.cfg.lat : (comPin ? comPin.lat : null);
       g.lng = g.cfg.lng != null ? g.cfg.lng : (comPin ? comPin.lng : null);
     });
-    // Goiânia primeiro, depois as outras cidades; dentro da cidade, ordem alfabética
-    grupos.sort((a, b) => (norm(a.cidade) === "goiania" ? 0 : 1) - (norm(b.cidade) === "goiania" ? 0 : 1)
+    // Prontas primeiro (Goiânia, depois outras cidades, ordem alfabética); lançamentos em construção por último
+    grupos.forEach(g => { g.lancamento = (g.cfg.situacao || "CONCLUÍDA") !== "CONCLUÍDA"; });
+    grupos.sort((a, b) => (a.lancamento - b.lancamento)
+      || (norm(a.cidade) === "goiania" ? 0 : 1) - (norm(b.cidade) === "goiania" ? 0 : 1)
       || a.cidade.localeCompare(b.cidade, "pt-BR") || a.nome.localeCompare(b.nome, "pt-BR"));
     return grupos;
   }
