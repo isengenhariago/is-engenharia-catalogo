@@ -385,6 +385,7 @@ function render(){
       <div class="actions">
         ${fotosBtn}
         <a class="btn" href="${esc(waLink(p))}">Falar no WhatsApp</a>
+        <button type="button" class="btn" onclick="IS_CAT.compartilhar('${esc(p.id)}', '${esc((p.empreendimento + ' · ' + p.rotulo).replace(/'/g, ''))}')">Link da casa</button>
         ${p.plantaUrl ? `<a class="btn" href="${esc(p.plantaUrl)}" target="_blank" rel="noopener">Projeto</a>` : ''}
         ${p.mapsUrl ? `<a class="btn" href="${esc(p.mapsUrl)}" target="_blank" rel="noopener">Ver no mapa</a>` : ''}
       </div>
@@ -430,6 +431,8 @@ document.getElementById('btnViewList').addEventListener('click', e => {
   buildPlantaView();
   render();
   montarMapa();
+  const alvo = IS_CAT.idDaUrl();
+  if(alvo && byId(alvo) && byId(alvo).status !== 'vendida') setTimeout(() => abrir(alvo), 300);
 })();
 </script>
 </body>

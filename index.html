@@ -91,6 +91,8 @@
   .aviso{border:1.5px dashed var(--is-cinza);border-radius:4px;padding:10px 14px;margin:16px 0 0;font-size:0.85rem;color:#FFFFFF;}
   .carregando{color:var(--text-muted);padding:24px 0;}
   .u-left .tag{display:inline-block;margin-top:2px;}
+  .unit-row.hl{outline:2px solid var(--is-azul);outline-offset:4px;border-radius:4px;background:rgba(0,113,185,.12);}
+  button.btn{cursor:pointer;}
 </style>
 </head>
 <body>
@@ -148,12 +150,12 @@
     else sub = [i.valorAvaliacao ? `Aval. Caixa: ${fmtBRL(i.valorAvaliacao)}` : '', i.comissao ? '5% comissão inclusa' : ''].filter(Boolean).join(' · ');
     const price = i.valorVenda ? `<div class="u-price">${fmtBRL(i.valorVenda)}</div>` : `<div class="u-price consulte">Consulte</div>`;
     const res = i.status === 'reservada';
-    return `<div class="unit-row${res ? ' is-reservada' : ''}">
+    return `<div class="unit-row${res ? ' is-reservada' : ''}" id="u-${esc(i.id)}">
       <div class="u-left"><span class="dot ${res ? 'reservada' : 'disponivel'}"></span><strong>${esc(i.rotulo)}</strong>${res ? '<span class="tag tag-res">Reservada</span>' : ''}${i.condicao ? `<span class="tag">${esc(i.condicao)}</span>` : ''}
         ${specs.length ? `<div class="u-specs">${specs.join(' · ')}</div>` : ''}
         ${i.descricao.length ? `<div class="u-desc">${esc(i.descricao.join(', '))}</div>` : ''}</div>
       <div class="u-mid">${price}${sub ? `<div class="u-sub">${sub}</div>` : ''}</div>
-      <div class="u-actions"><a class="btn primary" href="${esc(waLink(i))}">WhatsApp</a>${i.fotosUrl ? `<a class="btn" href="${esc(i.fotosUrl)}" target="_blank" rel="noopener">Fotos</a>` : ''}</div>
+      <div class="u-actions"><a class="btn primary" href="${esc(waLink(i))}">WhatsApp</a>${i.fotosUrl ? `<a class="btn" href="${esc(i.fotosUrl)}" target="_blank" rel="noopener">Fotos</a>` : ''}<button type="button" class="btn" title="Link desta casa" onclick="IS_CAT.compartilhar('${esc(i.id)}', '${esc((i.empreendimento + ' · ' + i.rotulo).replace(/'/g, ''))}')">Link</button></div>
     </div>`;
   }
 
@@ -189,6 +191,9 @@
     html += empCard(g);
   });
   el.innerHTML = html;
+  const alvo = IS_CAT.idDaUrl();
+  const row = alvo && document.getElementById('u-' + alvo);
+  if(row){ row.classList.add('hl'); setTimeout(() => row.scrollIntoView({behavior:'smooth', block:'center'}), 200); }
 })();
 </script>
 </body>
