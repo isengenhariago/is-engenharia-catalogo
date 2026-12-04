@@ -1,5 +1,5 @@
 /**
- * IS Engenharia — Automação da Planilha Mestre (Rev01 · 04/12/2026)
+ * IS Engenharia — Automação da Planilha Mestre (Rev01.1 · 04/12/2026)
  * Script DENTRO da planilha (Extensões → Apps Script). Não é o mesmo projeto do Catalogo.gs.
  *
  * 1) Toda edição numa linha da aba Imóveis preenche "Atualizado em" (data)
@@ -10,6 +10,7 @@
  * Instalação: cole este arquivo, rode "configurar" UMA vez e autorize. Pronto.
  */
 
+const PLANILHA_ID = '1jLDDzcxbgQnlNh9Pu89E1eYxi31tR158zdCx22PUn4I'; // Planilha Mestre
 const ABA = 'Imoveis';            // comparado sem acento
 const LAT = { min: -34, max: 6 };  // faixa do Brasil
 const LNG = { min: -74, max: -28 };
@@ -24,7 +25,7 @@ const EDITOR_PADRAO = 'Emilly';
 
 /** Rode uma vez: corrige coordenadas, cria a validação e instala o gatilho de edição. */
 function configurar() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SpreadsheetApp.getActiveSpreadsheet() || SpreadsheetApp.openById(PLANILHA_ID);
   const sh = aba_(ss);
   const c = colunas_(sh);
   if (c.lat == null || c.lng == null) throw new Error('Colunas Latitude/Longitude não encontradas');
