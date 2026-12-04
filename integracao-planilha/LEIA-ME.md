@@ -39,3 +39,26 @@ Alterou o `Catalogo.gs` depois? **Implantar → Gerenciar implantações → ✏
 - Na primeira visita sem resposta, usa `imoveis.json`, um retrato do repositório, também com aviso.
 - `?atualizar=1` no fim do link do site ignora o cache de 5 min do script.
 - `?fonte=arquivo.json` carrega um JSON de teste.
+
+## Automação dentro da planilha (`Planilha.gs`)
+
+É um projeto **separado**, que fica dentro da própria planilha. Ele faz três coisas:
+
+- **Carimbo automático:** qualquer edição numa linha da aba Imóveis preenche "Atualizado em" com a data do dia e "Atualizado por" com o nome de quem editou.
+  - O Google só informa o e-mail em alguns casos. Quando vem vazio, grava `EDITOR_PADRAO`, que é Emilly.
+- **Coordenadas:** corrige as já digitadas sem vírgula e passa a recusar latitude/longitude fora do Brasil.
+- **Formato da data:** "Atualizado em" fica em dd/mm/aaaa.
+
+Instalação:
+
+1. Na planilha: **Extensões → Apps Script**.
+2. Substitua o `Código.gs` pelo conteúdo de `Planilha.gs`.
+3. Selecione **`configurar`** → **Executar** → autorize.
+4. O log deve mostrar `OK: N coordenada(s) corrigida(s); validação aplicada; gatilho instalado.`
+
+Rode `configurar` só uma vez. Se rodar de novo, não duplica nada.
+
+## Link por casa
+
+- `index.html?id=ATH-05` ou `catalogo-completo.html?id=ATH-05` abre a página já destacando a casa.
+- O botão **Link** / **Link da casa** em cada unidade copia o link. No celular, abre o menu de compartilhar.
