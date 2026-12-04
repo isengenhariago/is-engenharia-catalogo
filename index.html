@@ -82,6 +82,15 @@
     .unit-row{grid-template-columns:1fr;gap:8px;}
     .u-mid{text-align:left;}
   }
+  /* Rev03 · 04/12/2026 — dados da Planilha Mestre */
+  .cell.reservada{background:transparent;border:1.5px dashed #FFFFFF;}
+  .dot.reservada{background:transparent;box-shadow:inset 0 0 0 1.5px #FFFFFF;}
+  .tag-res{border-style:dashed;border-color:#FFFFFF;}
+  .unit-row.is-reservada .u-price{opacity:.6;}
+  .u-price.consulte{font-family:'Barlow',Arial,sans-serif;font-size:0.95rem;font-weight:600;}
+  .aviso{border:1.5px dashed var(--is-cinza);border-radius:4px;padding:10px 14px;margin:16px 0 0;font-size:0.85rem;color:#FFFFFF;}
+  .carregando{color:var(--text-muted);padding:24px 0;}
+  .u-left .tag{display:inline-block;margin-top:2px;}
 </style>
 </head>
 <body>
@@ -89,176 +98,18 @@
 <div class="wrap">
 <header>
   <h1>Central de Disponibilidades</h1>
-  <p>Toque em WhatsApp pra falar direto sobre qualquer unidade. Atualizado em 19/10/2026.</p>
+  <p>Toque em WhatsApp pra falar direto sobre qualquer unidade. Atualizado em <span class="js-data">…</span>.</p>
   <div class="contact-row">
     <a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Vi%20a%20Central%20de%20Disponibilidades%20da%20IS%20Engenharia%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es.">Falar com IS Comercial</a>
     <a class="btn" href="https://wa.me/5562999969620?text=Ol%C3%A1%20C%C3%A9lio%2C%20sou%20corretor%28a%29%20e%20preciso%20de%20informa%C3%A7%C3%B5es%20sobre%20o%20AT%20Home%20Residence.">Falar com Célio (AT Home)</a>
   </div>
 </header>
 
-<div class="emp">
-  <div class="emp-head">
-    <div><h2>Res. Nossa Senhora Auxiliadora</h2><div class="emp-sub">Rua NS-09, QD.08, LT.01 e LT.03 — Goiânia</div>
-    <div class="emp-links"><a href="https://www.google.com/maps?q=-16.7005863,-49.4065399" target="_blank" rel="noopener">Ver no mapa</a> · <a href="./planta-situacao-ns09.pdf" target="_blank" rel="noopener">Projeto LT.03</a> · <a href="./planta-situacao-ns09-lt01.pdf" target="_blank" rel="noopener">Projeto LT.01</a></div></div>
-    <div class="emp-count">2 disponíveis</div>
-  </div>
-  <div class="status-grid" style="grid-template-columns:repeat(2,1fr)"><div class="cell vendida"><span class="clbl">LT.03 · Casa 1</span><span class="clst">vendida</span></div><div class="cell disponivel"><span class="clbl">LT.03 · Casa 2</span><span class="clst">disponível</span></div></div><div class="status-grid" style="grid-template-columns:repeat(3,1fr)"><div class="cell vendida"><span class="clbl">LT.01 · Casa 1</span><span class="clst">vendida</span></div><div class="cell vendida"><span class="clbl">LT.01 · Casa 2</span><span class="clst">vendida</span></div><div class="cell disponivel"><span class="clbl">LT.01 · Casa 3</span><span class="clst">disponível</span></div></div>
-  <div class="units">
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>LT.03 · Casa 2</strong>
-        <div class="u-specs">65.62 m² constr. · 100 m² lote</div>
-        <div class="u-desc">Casa térrea, porcelanato, 2 quartos (1 suíte), quintal</div></div>
-      <div class="u-mid"><div class="u-price">R$ 245.000</div><div class="u-sub">Aval. Caixa: R$ 289.032 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Casa%202%2C%20Rua%20NS-09%20QD.08%20LT.03%20%28Res.%20Nossa%20Senhora%20Auxiliadora%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/1Td_4xqw1vRUawCAPz68gIeZc_srtssPM?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>LT.01 · Casa 3</strong>
-        <div class="u-specs">68.23 m² constr. · 90.15 m² lote</div>
-        <div class="u-desc">Casa térrea, porcelanato, 2 quartos (1 suíte), garagem coberta</div></div>
-      <div class="u-mid"><div class="u-price">R$ 220.000</div><div class="u-sub">Aval. Caixa: R$ 240.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Casa%203%2C%20Rua%20NS-09%20QD.08%20LT.01%20%28Res.%20Nossa%20Senhora%20Auxiliadora%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/19AOrKE25O9mkhnS3u37S_5-d2EWOIfvm" target="_blank" rel="noopener">Fotos</a></div>
-    </div></div>
-</div>
-
-<div class="emp">
-  <div class="emp-head">
-    <div><h2>Res. Acrópole II</h2><div class="emp-sub">Rua Apolo Lykeios, Qd.01, Lt.28 a Lt.32 — Goiânia</div>
-    <div class="emp-links"><a href="https://www.google.com/maps?q=-16.7466202,-49.3569145" target="_blank" rel="noopener">Ver no mapa</a> · <a href="./planta-situacao-acropole2.pdf" target="_blank" rel="noopener">Projeto</a> · <a href="https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    <div class="emp-generalspecs">Todas as casas: 85,69 m² construídos · lote de 112,50 m² · térrea, porcelanato, 3 quartos (1 suíte), área gourmet c/ churrasqueira, garagem e quintal</div></div>
-    <div class="emp-count">10 disponíveis</div>
-  </div>
-  <div class="status-grid" style="grid-template-columns:repeat(2,1fr)"><div class="cell disponivel"><span class="clbl">Lt.28 · Casa 1</span><span class="clst">disponível</span></div><div class="cell disponivel"><span class="clbl">Lt.28 · Casa 2</span><span class="clst">disponível</span></div><div class="cell disponivel"><span class="clbl">Lt.29 · Casa 1</span><span class="clst">disponível</span></div><div class="cell disponivel"><span class="clbl">Lt.29 · Casa 2</span><span class="clst">disponível</span></div><div class="cell disponivel"><span class="clbl">Lt.30 · Casa 1</span><span class="clst">disponível</span></div><div class="cell disponivel"><span class="clbl">Lt.30 · Casa 2</span><span class="clst">disponível</span></div><div class="cell disponivel"><span class="clbl">Lt.31 · Casa 1</span><span class="clst">disponível</span></div><div class="cell disponivel"><span class="clbl">Lt.31 · Casa 2</span><span class="clst">disponível</span></div><div class="cell disponivel"><span class="clbl">Lt.32 · Casa 1</span><span class="clst">disponível</span></div><div class="cell disponivel"><span class="clbl">Lt.32 · Casa 2</span><span class="clst">disponível</span></div></div>
-  <div class="units">
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Lt.28 · Casa 1</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 310.000</div><div class="u-sub">Aval. Caixa: R$ 370.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Casa%201%2C%20Rua%20Apolo%20Lykeios%20Qd.01%20Lt.28%20%28Res.%20Acr%C3%B3pole%20II%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Lt.28 · Casa 2</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 310.000</div><div class="u-sub">Aval. Caixa: R$ 370.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Casa%202%2C%20Rua%20Apolo%20Lykeios%20Qd.01%20Lt.28%20%28Res.%20Acr%C3%B3pole%20II%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Lt.29 · Casa 1</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 310.000</div><div class="u-sub">Aval. Caixa: R$ 370.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Casa%201%2C%20Rua%20Apolo%20Lykeios%20Qd.01%20Lt.29%20%28Res.%20Acr%C3%B3pole%20II%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Lt.29 · Casa 2</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 310.000</div><div class="u-sub">Aval. Caixa: R$ 370.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Casa%202%2C%20Rua%20Apolo%20Lykeios%20Qd.01%20Lt.29%20%28Res.%20Acr%C3%B3pole%20II%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Lt.30 · Casa 1</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 310.000</div><div class="u-sub">Aval. Caixa: R$ 370.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Casa%201%2C%20Rua%20Apolo%20Lykeios%20Qd.01%20Lt.30%20%28Res.%20Acr%C3%B3pole%20II%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Lt.30 · Casa 2</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 310.000</div><div class="u-sub">Aval. Caixa: R$ 365.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Casa%202%2C%20Rua%20Apolo%20Lykeios%20Qd.01%20Lt.30%20%28Res.%20Acr%C3%B3pole%20II%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Lt.31 · Casa 1</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 310.000</div><div class="u-sub">Aval. Caixa: R$ 370.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Casa%201%2C%20Rua%20Apolo%20Lykeios%20Qd.01%20Lt.31%20%28Res.%20Acr%C3%B3pole%20II%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Lt.31 · Casa 2</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 310.000</div><div class="u-sub">Aval. Caixa: R$ 370.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Casa%202%2C%20Rua%20Apolo%20Lykeios%20Qd.01%20Lt.31%20%28Res.%20Acr%C3%B3pole%20II%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Lt.32 · Casa 1</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 310.000</div><div class="u-sub">Aval. Caixa: R$ 370.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Casa%201%2C%20Rua%20Apolo%20Lykeios%20Qd.01%20Lt.32%20%28Res.%20Acr%C3%B3pole%20II%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Lt.32 · Casa 2</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 310.000</div><div class="u-sub">Aval. Caixa: R$ 370.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Casa%202%2C%20Rua%20Apolo%20Lykeios%20Qd.01%20Lt.32%20%28Res.%20Acr%C3%B3pole%20II%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div></div>
-</div>
-
-<div class="emp">
-  <div class="emp-head">
-    <div><h2>Res. Jardim Primavera</h2><div class="emp-sub">Quadra 09 — Abadia de Goiás</div>
-    <div class="emp-links"><a href="https://www.google.com/maps?q=-16.7908497,-49.4240074" target="_blank" rel="noopener">Ver no mapa</a> · <a href="./planta-situacao-abadia-32a.pdf" target="_blank" rel="noopener">Projeto L32A</a> · <a href="./planta-situacao-abadia-33a.pdf" target="_blank" rel="noopener">Projeto L33A</a></div></div>
-    <div class="emp-count">2 disponíveis</div>
-  </div>
-  <div class="status-grid" style="grid-template-columns:repeat(2,1fr)"><div class="cell disponivel"><span class="clbl">L32A</span><span class="clst">disponível</span></div><div class="cell disponivel"><span class="clbl">L33A</span><span class="clst">disponível</span></div></div>
-  <div class="units">
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Rua P-27, QD.09, L32A</strong>
-        <div class="u-specs">80 m² constr. · 138 m² lote</div>
-        <div class="u-desc">Casa térrea, porcelanato, 2 quartos, churrasqueira, garagem coberta</div></div>
-      <div class="u-mid"><div class="u-price">R$ 234.350</div><div class="u-sub">Aval. Caixa: R$ 292.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20im%C3%B3vel%20em%20Rua%20P-27%2C%20QD.09%2C%20L32A%20%28Res.%20Jardim%20Primavera%2C%20Abadia%20de%20Goi%C3%A1s%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/1rpsB--5VfmVUQ7iNVSVP5DdUPDtEfa5-?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Rua P-27, QD.09, L33A</strong>
-        <div class="u-specs">80 m² constr. · 138 m² lote</div>
-        <div class="u-desc">Casa térrea, porcelanato, 2 quartos, churrasqueira</div></div>
-      <div class="u-mid"><div class="u-price">R$ 195.000</div><div class="u-sub">Aval. Caixa: R$ 205.000 · 5% comissão inclusa</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562984900083?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20im%C3%B3vel%20em%20Rua%20P-27%2C%20QD.09%2C%20L33A%20%28Res.%20Jardim%20Primavera%2C%20Abadia%20de%20Goi%C3%A1s%29.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/1rpsB--5VfmVUQ7iNVSVP5DdUPDtEfa5-?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div></div>
-</div>
-
-<div class="emp">
-  <div class="emp-head">
-    <div><h2>Condomínio AT Home</h2><div class="emp-sub">Rua Machado de Assis, Q.10, L.25-27-29 — Bairro Anhanguera, Goiânia</div>
-    <div class="emp-links"><a href="https://www.google.com/maps?q=-16.7196569,-49.2973828" target="_blank" rel="noopener">Ver no mapa</a> · <a href="./planta-situacao-at-home.pdf" target="_blank" rel="noopener">Projeto</a> · <a href="https://drive.google.com/drive/folders/11vUwlbAcZ-gd66KViOy7ziBG51LySVRK?usp=sharing" target="_blank" rel="noopener">Renders externos</a></div>
-    <div class="emp-generalspecs">Todos os sobrados: 138,90 m² construídos · lote de 120,04 a 123,04 m² · 3 suítes (1 master c/ sacada), garagem 2 carros, condomínio c/ guarita, piscina e churrasqueira</div></div>
-    <div class="emp-count">5 disponíveis</div>
-  </div>
-  <div class="status-grid" style="grid-template-columns:repeat(2,1fr)"><div class="cell vendida"><span class="clbl">Casa 04</span><span class="clst">vendida</span></div><div class="cell disponivel"><span class="clbl">Casa 08</span><span class="clst">disponível</span></div><div class="cell vendida"><span class="clbl">Casa 03</span><span class="clst">vendida</span></div><div class="cell disponivel"><span class="clbl">Casa 07</span><span class="clst">disponível</span></div><div class="cell vendida"><span class="clbl">Casa 02</span><span class="clst">vendida</span></div><div class="cell disponivel"><span class="clbl">Casa 06</span><span class="clst">disponível</span></div><div class="cell disponivel"><span class="clbl">Casa 01</span><span class="clst">disponível</span></div><div class="cell disponivel"><span class="clbl">Casa 05</span><span class="clst">disponível</span></div></div>
-  <div class="units">
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Casa 08</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 1.060.000</div><div class="u-sub">Entrada R$ 212.000 · Financ. R$ 848.000</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562999969620?text=Ol%C3%A1%20C%C3%A9lio%21%20Tenho%20interesse%20na%20Casa%2008%20do%20AT%20Home%20Residence.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/1uI2KReqvcWCwY6QmX7GOQExWMmfgAE0s?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Casa 07</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 1.060.000</div><div class="u-sub">Entrada R$ 212.000 · Financ. R$ 848.000</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562999969620?text=Ol%C3%A1%20C%C3%A9lio%21%20Tenho%20interesse%20na%20Casa%2007%20do%20AT%20Home%20Residence.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/1uI2KReqvcWCwY6QmX7GOQExWMmfgAE0s?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Casa 06</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 1.060.000</div><div class="u-sub">Entrada R$ 212.000 · Financ. R$ 848.000</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562999969620?text=Ol%C3%A1%20C%C3%A9lio%21%20Tenho%20interesse%20na%20Casa%2006%20do%20AT%20Home%20Residence.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/1uI2KReqvcWCwY6QmX7GOQExWMmfgAE0s?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Casa 01</strong><span class="tag">decorado</span>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 1.220.000</div><div class="u-sub">Entrada R$ 244.000 · Financ. R$ 976.000</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562999969620?text=Ol%C3%A1%20C%C3%A9lio%21%20Tenho%20interesse%20na%20Casa%2001%20do%20AT%20Home%20Residence.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/143pX3Eec6ofa0b9o9aUVL6p4M5JY1J3C?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div>
-    <div class="unit-row">
-      <div class="u-left"><span class="dot disponivel"></span><strong>Casa 05</strong>
-        </div>
-      <div class="u-mid"><div class="u-price">R$ 1.060.000</div><div class="u-sub">Entrada R$ 212.000 · Financ. R$ 848.000</div></div>
-      <div class="u-actions"><a class="btn primary" href="https://wa.me/5562999969620?text=Ol%C3%A1%20C%C3%A9lio%21%20Tenho%20interesse%20na%20Casa%2005%20do%20AT%20Home%20Residence.">WhatsApp</a><a class="btn" href="https://drive.google.com/drive/folders/1uI2KReqvcWCwY6QmX7GOQExWMmfgAE0s?usp=sharing" target="_blank" rel="noopener">Fotos</a></div>
-    </div></div>
-</div>
-
+<div id="aviso" class="aviso" hidden></div>
+<div id="conteudo"><p class="carregando">Carregando disponibilidade…</p></div>
 <footer>
   <p>Comissão de 5% inclusa nos valores de venda das unidades de revenda. Unidades do AT Home Residence seguem tabela própria da incorporação (entrada + financiamento Caixa).</p>
-  <p>Divulgação restrita — não autorizada em portais (OLX, ZAP Imóveis e similares). Preços conferidos em 19/10/2026.</p>
+  <p>Divulgação restrita — não autorizada em portais (OLX, ZAP Imóveis e similares). Disponibilidade e preços da planilha de <span class="js-data">…</span>; confirmação final com a IS no fechamento.</p>
 </footer>
 </div>
 <div class="is-rodape"><div class="in">
@@ -266,5 +117,78 @@
   <div><p><strong>IS Engenharia</strong></p><p class="sec">Responsável técnico: Eng. Civil Iago Felipe Tomaz Serbeto · CREA 1017361932D-GO</p>
   <p>IS Comercial <a href="https://wa.me/5562984900083">(62) 98490-0083</a> · <a href="mailto:is.engenhariago@gmail.com">is.engenhariago@gmail.com</a></p></div>
 </div></div>
+<script src="./dados.js"></script>
+<script>
+(async function(){
+  const { esc, fmtBRL, fmtM2, waLink, dataBR } = IS_CAT;
+  const el = document.getElementById('conteudo');
+  let d;
+  try { d = await IS_CAT.carregar(); }
+  catch(e){
+    el.innerHTML = '<p class="carregando">Não foi possível carregar a disponibilidade agora. Fale com a IS Comercial pelo WhatsApp.</p>';
+    return;
+  }
+  const dt = dataBR(d.atualizadoEm) || dataBR(d.geradoEm);
+  document.querySelectorAll('.js-data').forEach(s => s.textContent = dt || '—');
+  if(d.origem !== 'planilha' && d.origem !== 'teste'){
+    const av = document.getElementById('aviso');
+    av.hidden = false;
+    av.textContent = `Mostrando a última lista salva (${dt || 'sem data'}). Confirme a disponibilidade com a IS antes de oferecer ao cliente.`;
+  }
+
+  const cell = i => `<div class="cell ${i.status === 'disponível' ? 'disponivel' : i.status === 'reservada' ? 'reservada' : 'vendida'}"><span class="clbl">${esc(i.rotulo)}</span><span class="clst">${esc(i.status)}</span></div>`;
+
+  function unitRow(i){
+    const specs = [];
+    if(i.areaConstruida) specs.push(`${fmtM2(i.areaConstruida)} m² constr.`);
+    if(i.areaLote) specs.push(`${fmtM2(i.areaLote)} m² lote`);
+    if(i.areaPrivativa) specs.push(`${fmtM2(i.areaPrivativa)} m² privativa`);
+    let sub;
+    if(i.entrada != null) sub = `Entrada ${fmtBRL(i.entrada)} · Financ. ${fmtBRL(i.financiamento)}`;
+    else sub = [i.valorAvaliacao ? `Aval. Caixa: ${fmtBRL(i.valorAvaliacao)}` : '', i.comissao ? '5% comissão inclusa' : ''].filter(Boolean).join(' · ');
+    const price = i.valorVenda ? `<div class="u-price">${fmtBRL(i.valorVenda)}</div>` : `<div class="u-price consulte">Consulte</div>`;
+    const res = i.status === 'reservada';
+    return `<div class="unit-row${res ? ' is-reservada' : ''}">
+      <div class="u-left"><span class="dot ${res ? 'reservada' : 'disponivel'}"></span><strong>${esc(i.rotulo)}</strong>${res ? '<span class="tag tag-res">Reservada</span>' : ''}${i.condicao ? `<span class="tag">${esc(i.condicao)}</span>` : ''}
+        ${specs.length ? `<div class="u-specs">${specs.join(' · ')}</div>` : ''}
+        ${i.descricao.length ? `<div class="u-desc">${esc(i.descricao.join(', '))}</div>` : ''}</div>
+      <div class="u-mid">${price}${sub ? `<div class="u-sub">${sub}</div>` : ''}</div>
+      <div class="u-actions"><a class="btn primary" href="${esc(waLink(i))}">WhatsApp</a>${i.fotosUrl ? `<a class="btn" href="${esc(i.fotosUrl)}" target="_blank" rel="noopener">Fotos</a>` : ''}</div>
+    </div>`;
+  }
+
+  function empCard(g){
+    const ofertas = g.itens.filter(i => i.status !== 'vendida');
+    const ruas = [...new Set(g.itens.map(i => i.endereco))];
+    const sub = (ruas.length === 1 ? ruas[0] : ruas[0].split(/,\s*(?:qd|quadra)/i)[0]) + ' — ' + g.cidade;
+    const links = [];
+    if(g.lat != null) links.push(`<a href="https://www.google.com/maps?q=${g.lat},${g.lng}" target="_blank" rel="noopener">Ver no mapa</a>`);
+    const plantas = [...new Map(g.itens.filter(i => i.plantaUrl).map(i => [i.plantaUrl, i])).values()];
+    plantas.forEach(i => links.push(`<a href="${esc(i.plantaUrl)}" target="_blank" rel="noopener">Projeto${plantas.length > 1 && i.lote ? ' Lt.' + esc(i.lote) : ''}</a>`));
+    if(g.cfg.rendersUrl) links.push(`<a href="${esc(g.cfg.rendersUrl)}" target="_blank" rel="noopener">Renders</a>`);
+    const cont = [`${g.disponiveis} disponíve${g.disponiveis === 1 ? 'l' : 'is'}`];
+    if(g.reservadas) cont.push(`${g.reservadas} reservada${g.reservadas === 1 ? '' : 's'}`);
+    return `<div class="emp">
+      <div class="emp-head">
+        <div><h2>${esc(g.nome)}</h2><div class="emp-sub">${esc(sub)}</div>
+        ${links.length ? `<div class="emp-links">${links.join(' · ')}</div>` : ''}
+        ${(() => { const x = []; if(g.cfg.situacao === 'EM CONSTRUÇÃO') x.push('Em construção'); if(g.cfg.contatoNome) x.push('Atendimento: ' + esc(g.cfg.contatoNome)); return x.length ? `<div class="emp-generalspecs">${x.join(' · ')}</div>` : ''; })()}</div>
+        <div class="emp-count">${cont.join(' · ')}</div>
+      </div>
+      <div class="status-grid" style="grid-template-columns:repeat(${g.cols},1fr)">${g.itens.map(cell).join('')}</div>
+      <div class="units">${ofertas.length ? ofertas.map(unitRow).join('') : '<div class="unit-row"><div class="u-left u-desc">Todas as unidades vendidas.</div></div>'}</div>
+    </div>`;
+  }
+
+  const grupos = d.grupos.filter(g => g.itens.some(i => i.status !== 'vendida'));
+  if(!grupos.length){ el.innerHTML = '<p class="carregando">Nenhuma unidade disponível no momento. Fale com a IS Comercial.</p>'; return; }
+  let cidade = null, html = '';
+  grupos.forEach(g => {
+    if(g.cidade !== cidade){ html += `<div class="city-label">${esc(g.cidade)}</div>`; cidade = g.cidade; }
+    html += empCard(g);
+  });
+  el.innerHTML = html;
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,270 @@
+{
+ "geradoEm": "2026-12-04T13:05:00",
+ "snapshot": true,
+ "imoveis": [
+  {
+   "id": "ACR-30-2",
+   "empreendimento": "Res. Acrópole II",
+   "endereco": "Rua Apolo Lykeios, Qd. 01, Lt. 30",
+   "casa": "2",
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 85.69,
+   "areaTerreno": 112.5,
+   "valorVenda": 300000.0,
+   "valorAvaliacao": 365000.0,
+   "status": "Disponível",
+   "fotosUrl": "https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing",
+   "lat": -16.74662,
+   "lng": -49.356915,
+   "atualizadoEm": "02/12/2026"
+  },
+  {
+   "id": "ACR-32-1",
+   "empreendimento": "Res. Acrópole II",
+   "endereco": "Rua Apolo Lykeios, Qd. 01, Lt. 32",
+   "casa": "1",
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 85.69,
+   "areaTerreno": 112.5,
+   "valorVenda": 300000.0,
+   "valorAvaliacao": 370000.0,
+   "status": "Disponível",
+   "fotosUrl": "https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing",
+   "lat": -16.74662,
+   "lng": -49.356915,
+   "atualizadoEm": "02/12/2026"
+  },
+  {
+   "id": "ACR-32-2",
+   "empreendimento": "Res. Acrópole II",
+   "endereco": "Rua Apolo Lykeios, Qd. 01, Lt. 32",
+   "casa": "2",
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 85.69,
+   "areaTerreno": 112.5,
+   "valorVenda": 300000.0,
+   "valorAvaliacao": 370000.0,
+   "status": "Disponível",
+   "fotosUrl": "https://drive.google.com/drive/folders/18bHMjsJ_I3PBOWWA_CxAV48nZxdYgQmM?usp=sharing",
+   "lat": -16.74662,
+   "lng": -49.356915,
+   "atualizadoEm": "02/12/2026"
+  },
+  {
+   "id": "BV4-02-1",
+   "empreendimento": "Res. Buena Vista IV",
+   "endereco": "Rua José Ernesto Moraes, Qd. 74, Lt. 02",
+   "casa": "1",
+   "quartos": 2,
+   "suite": "Não",
+   "areaConstruida": 75.95,
+   "areaTerreno": 125.0,
+   "valorVenda": 270000.0,
+   "valorAvaliacao": 290700.0,
+   "status": "Disponível",
+   "fotosUrl": "https://drive.google.com/drive/folders/1tOoKf-il2eSPHJ2vo4PtOIecBmrzeUhC?usp=sharing",
+   "lat": -16.719973,
+   "lng": -49.397709,
+   "atualizadoEm": "02/12/2026"
+  },
+  {
+   "id": "BV4-02-2",
+   "empreendimento": "Res. Buena Vista IV",
+   "endereco": "Rua José Ernesto Moraes, Qd. 74, Lt. 02",
+   "casa": "2",
+   "quartos": 2,
+   "suite": "Não",
+   "areaConstruida": 77.27,
+   "areaTerreno": 125.0,
+   "valorVenda": 270000.0,
+   "valorAvaliacao": 327000.0,
+   "status": "Disponível",
+   "fotosUrl": "https://drive.google.com/drive/folders/1tOoKf-il2eSPHJ2vo4PtOIecBmrzeUhC?usp=sharing",
+   "lat": -16.719973,
+   "lng": -49.397709,
+   "atualizadoEm": "02/12/2026"
+  },
+  {
+   "id": "JP-33A",
+   "empreendimento": "Res. Jardim Primavera",
+   "endereco": "Rua P-27, Qd. 09, Lt. 33A",
+   "quartos": 2,
+   "suite": "Não",
+   "areaConstruida": 80.0,
+   "areaTerreno": 138.0,
+   "valorVenda": 195000.0,
+   "valorAvaliacao": 200000.0,
+   "status": "Disponível",
+   "fotosUrl": "https://drive.google.com/drive/folders/1rpsB--5VfmVUQ7iNVSVP5DdUPDtEfa5-?usp=sharing",
+   "lat": -16.79205,
+   "lng": -49.41945,
+   "atualizadoEm": "02/12/2026"
+  },
+  {
+   "id": "JP-32A",
+   "empreendimento": "Res. Jardim Primavera",
+   "endereco": "Rua P-27, Qd. 09, Lt. 32A",
+   "status": "Vendida",
+   "lat": -16.791813,
+   "lng": -49.419304,
+   "atualizadoEm": "02/12/2026"
+  },
+  {
+   "id": "NSA-01-3",
+   "empreendimento": "Res. Nossa Senhora Auxiliadora",
+   "endereco": "Rua NS-09, Qd. 08, Lt. 01",
+   "casa": "3",
+   "status": "Vendida",
+   "lat": -16.700586,
+   "lng": -49.40654,
+   "atualizadoEm": "02/12/2026"
+  },
+  {
+   "id": "ATH-01",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "1",
+   "status": "Disponível",
+   "lat": -16.719732,
+   "lng": -49.297165,
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 138.9,
+   "areaTerreno": 120.04,
+   "valorVenda": 1220000,
+   "fotosUrl": "https://drive.google.com/drive/folders/143pX3Eec6ofa0b9o9aUVL6p4M5JY1J3C"
+  },
+  {
+   "id": "ATH-02",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "2",
+   "status": "Vendida",
+   "lat": -16.719732,
+   "lng": -49.297165
+  },
+  {
+   "id": "ATH-03",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "3",
+   "status": "Vendida",
+   "lat": -16.719732,
+   "lng": -49.297165
+  },
+  {
+   "id": "ATH-04",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "4",
+   "status": "Vendida",
+   "lat": -16.719732,
+   "lng": -49.297165
+  },
+  {
+   "id": "ATH-05",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "5",
+   "status": "Disponível",
+   "lat": -16.719732,
+   "lng": -49.297165,
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 138.9,
+   "areaTerreno": 120.04,
+   "valorVenda": 1060000,
+   "fotosUrl": "https://drive.google.com/drive/folders/143pX3Eec6ofa0b9o9aUVL6p4M5JY1J3C"
+  },
+  {
+   "id": "ATH-06",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "6",
+   "status": "Disponível",
+   "lat": -16.719732,
+   "lng": -49.297165,
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 138.9,
+   "areaTerreno": 120.04,
+   "valorVenda": 1060000,
+   "fotosUrl": "https://drive.google.com/drive/folders/143pX3Eec6ofa0b9o9aUVL6p4M5JY1J3C"
+  },
+  {
+   "id": "ATH-07",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "7",
+   "status": "Disponível",
+   "lat": -16.719732,
+   "lng": -49.297165,
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 138.9,
+   "areaTerreno": 120.04,
+   "valorVenda": 1060000,
+   "fotosUrl": "https://drive.google.com/drive/folders/143pX3Eec6ofa0b9o9aUVL6p4M5JY1J3C"
+  },
+  {
+   "id": "ATH-08",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "8",
+   "status": "Disponível",
+   "lat": -16.719732,
+   "lng": -49.297165,
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 138.9,
+   "areaTerreno": 120.04,
+   "valorVenda": 1060000,
+   "fotosUrl": "https://drive.google.com/drive/folders/143pX3Eec6ofa0b9o9aUVL6p4M5JY1J3C"
+  }
+ ],
+ "empreendimentos": [
+  {
+   "nome": "Res. Acrópole II",
+   "cidade": "Goiânia"
+  },
+  {
+   "nome": "Res. Buena Vista III",
+   "cidade": "Goiânia"
+  },
+  {
+   "nome": "Res. Buena Vista IV",
+   "cidade": "Goiânia"
+  },
+  {
+   "nome": "Res. Jardim Primavera",
+   "cidade": "Abadia de Goiás"
+  },
+  {
+   "nome": "Res. Nossa Senhora Auxiliadora",
+   "cidade": "Goiânia"
+  },
+  {
+   "nome": "Res. Santa Efigênia",
+   "cidade": "Goiânia"
+  },
+  {
+   "nome": "Parque Eldorado Oeste",
+   "cidade": "Goiânia"
+  },
+  {
+   "nome": "Conjunto Vera Cruz",
+   "cidade": "Goiânia"
+  },
+  {
+   "nome": "Itaipu",
+   "cidade": "Goiânia"
+  },
+  {
+   "nome": "Condomínio AT Home",
+   "cidade": "Goiânia"
+  }
+ ]
+}
