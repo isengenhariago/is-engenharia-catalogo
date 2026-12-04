@@ -332,7 +332,7 @@ function render(){
   const nat = (a,b) => String(a||'').localeCompare(String(b||''), 'pt-BR', {numeric:true});
   if(ord === 'menor') items.sort((a,b) => (a.valorVenda ?? Infinity) - (b.valorVenda ?? Infinity));
   else if(ord === 'maior') items.sort((a,b) => (b.valorVenda ?? -Infinity) - (a.valorVenda ?? -Infinity));
-  else items.sort((a,b) => a.bairro.localeCompare(b.bairro, 'pt-BR') || nat(a.lote, b.lote) || nat(a.casa, b.casa));
+  else items.sort((a,b) => ((a.situacao !== 'CONCLUÍDA') - (b.situacao !== 'CONCLUÍDA')) || a.bairro.localeCompare(b.bairro, 'pt-BR') || nat(a.lote, b.lote) || nat(a.casa, b.casa));
 
   const nDisp = items.filter(p => p.status === 'disponível').length, nRes = items.length - nDisp;
   countEl.textContent = `${nDisp} disponíve${nDisp === 1 ? 'l' : 'is'}` + (nRes ? ` · ${nRes} reservada${nRes === 1 ? '' : 's'}` : '');
@@ -425,7 +425,7 @@ document.getElementById('btnViewList').addEventListener('click', e => {
     av.hidden = false;
     av.textContent = `Mostrando a última lista salva (${dt || 'sem data'}). Confirme a disponibilidade com a IS antes de oferecer ao cliente.`;
   }
-  const bairros = ['todos', ...new Set(properties.filter(p => p.status !== 'vendida').map(p => p.bairro))];
+  const bairros = ['todos', ...new Set(grupos.map(g => g.bairro))];
   bairroSel.innerHTML = bairros.map(b => `<option value="${esc(b)}">${b === 'todos' ? 'Todos os bairros/empreendimentos' : esc(b)}</option>`).join('');
   buildPlantaView();
   render();
