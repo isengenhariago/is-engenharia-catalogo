@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-04T12:00:00",
+ "geradoEm": "2026-12-04T13:05:00",
  "snapshot": true,
  "imoveis": [
   {
@@ -121,6 +121,108 @@
    "lat": -16.700586,
    "lng": -49.40654,
    "atualizadoEm": "02/12/2026"
+  },
+  {
+   "id": "ATH-01",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "1",
+   "status": "Disponível",
+   "lat": -16.719732,
+   "lng": -49.297165,
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 138.9,
+   "areaTerreno": 120.04,
+   "valorVenda": 1220000,
+   "fotosUrl": "https://drive.google.com/drive/folders/143pX3Eec6ofa0b9o9aUVL6p4M5JY1J3C"
+  },
+  {
+   "id": "ATH-02",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "2",
+   "status": "Vendida",
+   "lat": -16.719732,
+   "lng": -49.297165
+  },
+  {
+   "id": "ATH-03",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "3",
+   "status": "Vendida",
+   "lat": -16.719732,
+   "lng": -49.297165
+  },
+  {
+   "id": "ATH-04",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "4",
+   "status": "Vendida",
+   "lat": -16.719732,
+   "lng": -49.297165
+  },
+  {
+   "id": "ATH-05",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "5",
+   "status": "Disponível",
+   "lat": -16.719732,
+   "lng": -49.297165,
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 138.9,
+   "areaTerreno": 120.04,
+   "valorVenda": 1060000,
+   "fotosUrl": "https://drive.google.com/drive/folders/143pX3Eec6ofa0b9o9aUVL6p4M5JY1J3C"
+  },
+  {
+   "id": "ATH-06",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "6",
+   "status": "Disponível",
+   "lat": -16.719732,
+   "lng": -49.297165,
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 138.9,
+   "areaTerreno": 120.04,
+   "valorVenda": 1060000,
+   "fotosUrl": "https://drive.google.com/drive/folders/143pX3Eec6ofa0b9o9aUVL6p4M5JY1J3C"
+  },
+  {
+   "id": "ATH-07",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "7",
+   "status": "Disponível",
+   "lat": -16.719732,
+   "lng": -49.297165,
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 138.9,
+   "areaTerreno": 120.04,
+   "valorVenda": 1060000,
+   "fotosUrl": "https://drive.google.com/drive/folders/143pX3Eec6ofa0b9o9aUVL6p4M5JY1J3C"
+  },
+  {
+   "id": "ATH-08",
+   "empreendimento": "Condomínio AT Home",
+   "endereco": "Rua Machado de Assis, Q.10, L.25-27-29",
+   "casa": "8",
+   "status": "Disponível",
+   "lat": -16.719732,
+   "lng": -49.297165,
+   "quartos": 3,
+   "suite": "Sim",
+   "areaConstruida": 138.9,
+   "areaTerreno": 120.04,
+   "valorVenda": 1060000,
+   "fotosUrl": "https://drive.google.com/drive/folders/143pX3Eec6ofa0b9o9aUVL6p4M5JY1J3C"
   }
  ],
  "empreendimentos": [

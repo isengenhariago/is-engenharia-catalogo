@@ -8,7 +8,7 @@
   "use strict";
 
   // URL do app da web (Implantar → Gerenciar implantações → URL terminada em /exec)
-  const API_URL = "";
+  const API_URL = "https://script.google.com/macros/s/AKfycbyQOGjth8LFtceflwEpNlMgA4TMz4z04KsF9_ffahjZ_AY6vbRxEYkhwDFkUltrDoJ8/exec";
   const SNAPSHOT_URL = "./imoveis.json";
   const LS_KEY = "is_catalogo_v1";
 
@@ -55,6 +55,15 @@
     : Number(v).toLocaleString("pt-BR", { maximumFractionDigits: 2 });
   const semZero = s => String(s).replace(/^0+(?=\d)/, "");
 
+  // Coordenada digitada sem vírgula (ex.: -16719732) → -16.719732. Faixa do Brasil.
+  function coord(v, min, max) {
+    if (v == null || v === "") return null;
+    let n = Number(String(v).replace(",", "."));
+    if (!isFinite(n) || n === 0) return null;
+    for (let k = 0; k < 12 && (n < min || n > max); k++) n /= 10;
+    return n >= min && n <= max ? n : null;
+  }
+
   function cfgDe(nome) {
     return EMPREENDIMENTOS.find(e => e.re.test(nome || "")) || null;
   }
@@ -87,8 +96,8 @@
       const cidade = cidades[norm(r.empreendimento)] || "Goiânia";
       const lote = loteDe(r.endereco);
       const casa = r.casa != null && String(r.casa).trim() !== "" ? String(r.casa).trim() : null;
-      const lat = r.lat != null ? Number(r.lat) : (cfg.lat != null ? cfg.lat : null);
-      const lng = r.lng != null ? Number(r.lng) : (cfg.lng != null ? cfg.lng : null);
+      let lat = coord(r.lat, -34, 6), lng = coord(r.lng, -74, -28);
+      if (lat == null || lng == null) { lat = cfg.lat != null ? cfg.lat : null; lng = cfg.lng != null ? cfg.lng : null; }
 
       const descricao = [];
       if (cfg.quartosAuto !== false && r.quartos) {
