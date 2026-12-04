@@ -233,5 +233,32 @@
     return p.length === 3 ? `${p[2]}/${p[1]}/${p[0]}` : iso;
   }
 
-  global.IS_CAT = { carregar, waLink, esc, fmtBRL, fmtM2, dataBR, WHATSAPP_IS, WHATSAPP_CELIO };
+  // Link direto para uma casa (?id=ATH-05) na página atual
+  function linkCasa(id) {
+    return location.origin + location.pathname + "?id=" + encodeURIComponent(id);
+  }
+  function aviso(msg) {
+    let t = document.getElementById("is-toast");
+    if (!t) {
+      t = document.createElement("div"); t.id = "is-toast";
+      t.style.cssText = "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#FFFFFF;color:#001C37;font:600 0.9rem Barlow,Arial,sans-serif;padding:10px 16px;border-radius:4px;box-shadow:0 4px 16px rgba(0,0,0,.4);z-index:9999;transition:opacity .3s";
+      document.body.appendChild(t);
+    }
+    t.textContent = msg; t.style.opacity = "1";
+    clearTimeout(t._h); t._h = setTimeout(() => { t.style.opacity = "0"; }, 2200);
+  }
+  async function compartilhar(id, titulo) {
+    const url = linkCasa(id);
+    if (navigator.share) {
+      try { await navigator.share({ title: titulo, text: titulo, url }); return; }
+      catch (e) { if (e && e.name === "AbortError") return; }
+    }
+    try { await navigator.clipboard.writeText(url); aviso("Link da casa copiado"); }
+    catch (e) { window.prompt("Copie o link da casa:", url); }
+  }
+  function idDaUrl() {
+    return new URLSearchParams(location.search).get("id");
+  }
+
+  global.IS_CAT = { carregar, waLink, esc, fmtBRL, fmtM2, dataBR, linkCasa, compartilhar, idDaUrl, WHATSAPP_IS, WHATSAPP_CELIO };
 })(window);
